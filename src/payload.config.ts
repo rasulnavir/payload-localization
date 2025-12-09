@@ -31,4 +31,11 @@ export default buildConfig({
   }),
   sharp,
   plugins: [],
+  localization: {
+    defaultLocale: 'en',
+    locales: [
+      { code: 'en', label: 'English' },
+      { code: 'az', label: 'Azerbaijani' },
+    ],
+  },
 })
